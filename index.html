@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buon Natale</title>
+  <style>
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (orientation: portrait) {
+      img {
+        object-position: center 75%;
+      }
+    }
+
+    audio {
+      position: fixed;
+      bottom: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 280px;
+      max-width: calc(100% - 2rem);
+    }
+  </style>
+</head>
+<body>
+  <picture>
+    <source media="(orientation: landscape)" srcset="landscape.jpeg">
+    <img src="portrait.jpeg" alt="Buon Natale in un bosco innevato">
+  </picture>
+  <audio controls autoplay loop preload="auto" aria-label="Musica di sottofondo: Jingle Bells">
+    <source src="jingle-bells.mp3" type="audio/mpeg">
+    Il tuo browser non supporta la riproduzione audio.
+  </audio>
+</body>
+</html>
